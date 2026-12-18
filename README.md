@@ -1,17 +1,3 @@
----
-title: Job Application Outreach Agent
-emoji: 🎯
-colorFrom: indigo
-colorTo: purple
-sdk: gradio
-sdk_version: 5.9.1
-app_file: app.py
-pinned: false
-license: mit
-short_description: Paste a JD, AI finds and emails top 10 hiring contacts
-python_version: "3.10"
----
-
 # Job Application Outreach Agent
 
 Gradio and n8n agent finding hiring contacts from a job description and sending personalized outreach emails.
